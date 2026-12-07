@@ -1,4 +1,4 @@
-# NEMA 17 / NEMA 23 fabrication
+# NEMA motor controller series
 
 - **Motor-current routing.** Keep motor supply, winding outputs, and shunt load paths on the top or bottom copper layers. Check trace widths, narrow pad escapes, and vias against the expected current and copper weight.
 - **Thermal vias and ground.** Verify that the driver's exposed pad connects to solid ground copper through thermal vias. Check the drill and solder mask files for the intended via-in-pad treatment.
